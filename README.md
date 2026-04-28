@@ -1,1 +1,3 @@
-# CA-1-on-Diamond-shaped-asterisk-
+POUOPDIE JORDY WOLFGANE 
+Computer Science 
+537125
